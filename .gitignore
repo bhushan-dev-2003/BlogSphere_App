@@ -1,0 +1,11 @@
+# React
+node_modules/
+build/
+
+# Spring Boot
+target/
+*.log
+
+# IDE
+.vscode/
+.idea/
